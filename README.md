@@ -4,6 +4,8 @@ A support agent you can talk to. Each message is sorted into a category, its sen
 
 Built with LangGraph (the flow), LangChain and Groq (the model), Gradio (the chat UI) and FastAPI (the JSON API). One process, one port: the chat is at `/`, the API at `/chat`, and FastAPI's documentation at `/docs`.
 
+![Agent Flow](support-agent-flow.png)
+
 ## The files
 
 | File | What it does |

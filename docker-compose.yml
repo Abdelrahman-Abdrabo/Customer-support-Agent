@@ -1,0 +1,10 @@
+services:
+  customer-support-agent:
+    build: .
+    image: customer-support-agent:1.0.0
+    container_name: customer-support-agent
+    env_file:
+      - .env
+    ports:
+      - "7860:7860"
+    restart: unless-stopped
